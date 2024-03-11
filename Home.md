@@ -1,1 +1,1 @@
-Welcome to the android-notebook-by-bangkit wiki!
+Hi mate, this is my private repo for my Wiki Notebook related to Android Development
