@@ -4,11 +4,11 @@
 + An `Intent` is a messaging objects that you can use to request an action from another `app component`. Although intents facilitate communication between components in several ways.
 + There are `three` fundamental` use cases:
 1. **Starting an Activity**
-    + An `Activity` represent a single `screen` in an app. You can start a new instance of `Activity` by passing an `Intent` to [startActivity()](https://developer.android.com/reference/android/content/Context#startActivity(android.content.Intent). The `Intent` describes the activity to start and carries any necessary data.
+    + An `Activity` represent a single `screen` in an app. You can start a new instance of `Activity` by passing an `Intent` to [startActivity()](https://developer.android.com/reference/android/content/Context#startActivity). The `Intent` describes the activity to start and carries any necessary data.
 2. **Starting a Service**
     + A `Service` is a component that performs operation in the background without a user interface. For Android 5.0 (API level 21) and later, you can start a service with [JobScheduler](https://developer.android.com/reference/android/app/job/JobScheduler)
 3. **Delivering a Broadcast**
-    + A `Broadcast` is a message that any app can receive. The system delivers various broadcast for system events, such as when the system boots up or the device start charging. You can deliver a broadcast to other apps by passing an `Intent` to [sendBroadCast](https://developer.android.com/reference/android/content/Context#sendBroadcast(android.content.Intent)
+    + A `Broadcast` is a message that any app can receive. The system delivers various broadcast for system events, such as when the system boots up or the device start charging. You can deliver a broadcast to other apps by passing an `Intent` to [sendBroadCast](https://developer.android.com/reference/android/content/Context#sendBroadcast)
 
 ### Intent Types
 + `Explicit Intent`: Specify which component of which application will satisfy the intent, by specifying a full `ComponentName`.
