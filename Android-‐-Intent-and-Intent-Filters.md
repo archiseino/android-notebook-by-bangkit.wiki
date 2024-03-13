@@ -181,6 +181,8 @@ if (sendIntent.resolveActivity(packageManager) != null) {
 ```
 
 + Each `<data>` element can specify a URI structure and a data type (MIME media type). Each part of the URI is seperate attribute: `scheme`, `host`, `port`, and `path`:
-$$<scheme>://<host>:<port>/<path>$$
+```xml
+<scheme>://<host>:<port>/<path>
+```
 
 + In this URI, the scheme is `content`, the host is `com.example.project`, the port is `200` and the path is `folder/subfolder/etc/`.
